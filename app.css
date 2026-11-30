@@ -94,6 +94,21 @@ nav button.on{color:var(--brand2)}
 #rest{position:fixed;left:10px;right:10px;bottom:calc(74px + env(safe-area-inset-bottom));background:var(--ink);color:var(--bg);border-radius:14px;padding:8px 8px 8px 16px;display:flex;align-items:center;gap:8px;z-index:6;max-width:740px;margin:0 auto}
 #rest b{font:800 28px "Barlow Condensed","Arial Narrow",system-ui;font-variant-numeric:tabular-nums;flex:1}
 #rest button{background:transparent;color:var(--bg);border:1.5px solid color-mix(in srgb,var(--bg) 40%,transparent);border-radius:10px;min-height:44px;padding:0 12px;font:700 14px system-ui}
+.sh,.set{grid-template-columns:44px minmax(0,1.2fr) minmax(0,1fr) minmax(0,.8fr) 46px}
+.set .n{font-size:13px}.set.cal .n{color:var(--mut)}.set.top .n{color:var(--brand2)}
+.set.cal input{border-style:dashed}
+.tec{background:var(--bg);margin:12px 0 0;padding:10px 14px}.tec p{font-size:14px;margin:6px 0}
+a.btn{display:inline-flex;align-items:center;text-decoration:none}
+.exl{margin-top:10px}
+.exed{background:var(--bg);margin:8px 0;padding:0}
+.exed>summary{padding:12px 14px;min-height:44px}
+.edb{display:grid;gap:10px;padding:0 14px 14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1.5px solid var(--line);border-radius:12px;overflow:hidden}
+.seg button{border:0;background:transparent;color:var(--ink);min-height:44px;font:600 14px system-ui;cursor:pointer;padding:0 4px}
+.seg button+button{border-left:1.5px solid var(--line)}.seg button.on{background:var(--ink);color:var(--bg)}
+.plan{display:grid;gap:6px}.prow{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,.8fr) minmax(0,.8fr) 44px;gap:6px;align-items:center}
+.prow.ph{font-size:12px;color:var(--mut)}.prow input{text-align:center;padding:0 4px}.prow select{padding:0 6px}
 [hidden]{display:none!important}
 #rest.fin{background:var(--acc);color:var(--accInk)}#rest.fin button{color:var(--accInk)}
 #toast{position:fixed;left:14px;right:14px;top:14px;margin:0 auto;max-width:560px;background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;font-size:15px;z-index:9;transition:opacity .25s}
