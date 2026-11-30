@@ -1,5 +1,5 @@
 {
-const KEY='gymlog.v1';
+const KEY='gymlog.v1',VERSION='1.3';
 const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],DIA=['dom','lun','mar','mié','jue','vie','sáb'];
 const GROUPS=['Pecho','Espalda','Hombro','Bíceps','Tríceps','Cuádriceps','Femoral','Glúteo','Pantorrilla','Core','Otro'];
 const EQUIP={'':'Sin definir',maquina:'Máquina',libre:'Peso libre',polea:'Polea',corporal:'Peso corporal'};
@@ -294,7 +294,7 @@ function vRutina(){
  `<button class="btn big" data-a="addday" style="margin-top:8px">+ Agregar día</button>`+sh;
 }
 function vDatos(){
- let o=`<h2 style="margin-top:8px">Tus datos</h2><div class="card"><h3>Privacidad</h3><p>Todo se guarda solo en este navegador de tu teléfono. La app no envía nada a internet, no tiene cuentas, ni anuncios, ni rastreadores, y no pide cámara, ubicación, contactos, fotos ni notificaciones. Los botones de video solo abren YouTube o tu enlace cuando tú los tocas.</p><p class="mut">Almacenamiento: ${storageOK?'funcionando':'no disponible en este navegador'} · ${S.sessions.length} sesiones · ${S.body.length} pesajes</p></div>`;
+ let o=`<h2 style="margin-top:8px">Tus datos</h2><div class="card"><h3>Privacidad</h3><p>Todo se guarda solo en este navegador de tu teléfono. La app no envía nada a internet, no tiene cuentas, ni anuncios, ni rastreadores, y no pide cámara, ubicación, contactos, fotos ni notificaciones. Los botones de video solo abren YouTube o tu enlace cuando tú los tocas.</p><p class="mut">Versión ${VERSION} · Almacenamiento: ${storageOK?'funcionando':'no disponible en este navegador'} · ${S.sessions.length} sesiones · ${S.body.length} pesajes</p></div>`;
  o+=`<div class="card"><h3>Descanso entre series</h3><label>Segundos<input type="number" data-c="rest" value="${S.settings.rest}" min="15" max="600"></label></div>`;
  o+=`<div class="card"><h3>Respaldo</h3><p class="mut">${S.settings.lastBackup?'Último: '+esc(short(S.settings.lastBackup)):'Aún no has hecho respaldo.'} Guárdalo donde tú quieras (notas, correo a ti mismo, tu nube).</p><div class="rowb">${dl?'<button class="btn" data-a="download">Descargar archivo</button>':''}<button class="btn ghost" data-a="copy">Copiar respaldo</button></div><textarea id="bk" readonly hidden aria-label="Respaldo"></textarea></div>`;
  o+=`<div class="card"><h3>Restaurar</h3><label>Desde archivo .json<input type="file" accept=".json,application/json" data-c="file"></label><label style="margin-top:8px">O pega el texto del respaldo<textarea id="paste" maxlength="5000000"></textarea></label><div class="rowb"><button class="btn ghost" data-a="checkpaste">Revisar respaldo</button></div>`;

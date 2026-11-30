@@ -1,6 +1,6 @@
 {
-  "name": "Bitácora de gym",
-  "short_name": "Gym",
+  "name": "Bitácora Gym",
+  "short_name": "Bitácora Gym",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
